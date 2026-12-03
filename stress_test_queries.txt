@@ -1,0 +1,196 @@
+================================================================================
+                    AGENTBLACK STRESS TEST QUERIES
+                    Intelligent Context Management System
+================================================================================
+
+This file contains stress test queries designed to push the new intelligent context 
+management system to its limits and validate its effectiveness in preventing 
+MALFORMED_FUNCTION_CALL errors and managing context overflow.
+
+================================================================================
+                            TEST CATEGORIES
+================================================================================
+
+1. CONTEXT OVERFLOW TESTS - Test the core problem the system solves
+2. MULTI-STEP EXECUTION TESTS - Test tool execution optimization
+3. COMPLEX REASONING TESTS - Test rich context handling
+4. CREATIVE TASK TESTS - Test balanced context strategy
+5. RESEARCH + ANALYSIS TESTS - Test enhanced context management
+6. MEMORY + CONTEXT TESTS - Test full system integration
+7. CONTEXT SWITCHING TESTS - Test adaptive strategies
+8. LONG CONVERSATION TESTS - Test sustained context management
+9. ERROR RECOVERY TESTS - Test graceful degradation
+10. PERFORMANCE MONITORING TESTS - Test analytics and optimization
+
+================================================================================
+                        1. CONTEXT OVERFLOW TEST
+================================================================================
+
+Create a comprehensive research document about artificial intelligence, machine 
+learning, deep learning, neural networks, computer vision, natural language 
+processing, robotics, autonomous vehicles, quantum computing, blockchain 
+technology, cybersecurity, cloud computing, edge computing, internet of things, 
+5G networks, virtual reality, augmented reality, mixed reality, digital twins, 
+smart cities, renewable energy, climate change, space exploration, biotechnology, 
+nanotechnology, and the future of technology. Include detailed analysis, examples, 
+case studies, and predictions for the next 50 years. Also create a folder structure 
+to organize this information, generate multiple files with different formats, and 
+create a visual presentation summarizing all findings.
+
+Create a comprehensive research document about artificial intelligence, machine 
+learning, deep learning, robotics, autonomous vehicles, quantum computing, blockchain 
+technology, cybersecurity.Include detailed analysis, examples, 
+case studies, and predictions for the next 50 years. Also create a folder structure 
+to organize this information, generate multiple files with different formats, and summarizing all findings.
+
+Create a comprehensive research document about artificial intelligence, machine 
+learning, deep learning.Include detailed analysis, examples, 
+case studies, and predictions for the next 50 years. Also create a folder structure 
+to organize this information, generate multiple files with different formats
+
+================================================================================
+                    2. MULTI-STEP TOOL EXECUTION TEST
+================================================================================
+
+Create a folder called "stress_test", then create subfolders "data", "analysis", 
+"reports", and "presentations". Inside each subfolder, create 5 different files 
+with different content. Then search the web for information about the latest AI 
+developments, analyze the search results, create a summary report, generate a 
+visual chart, and save everything in the appropriate folders. Also set up a 
+reminder for tomorrow to review the work, and create a todo list for follow-up tasks.
+
+================================================================================
+                       3. COMPLEX REASONING TEST
+================================================================================
+
+Analyze the relationship between climate change, renewable energy adoption, 
+economic policies, technological innovation, and social behavior patterns. 
+Consider historical data, current trends, and future projections. Compare 
+different countries' approaches, evaluate the effectiveness of various strategies, 
+identify key challenges and opportunities, and provide detailed recommendations 
+for policymakers, businesses, and individuals. Include statistical analysis, 
+case studies, and predictive modeling.
+
+================================================================================
+                      4. CREATIVE TASK TEST
+================================================================================
+
+Write a creative science fiction story about a future where AI and humans 
+collaborate to solve climate change. The story should be at least 2000 words, 
+include multiple characters, detailed world-building, scientific accuracy, 
+emotional depth, and a compelling plot. Then create an accompanying soundtrack 
+description, design the book cover, write marketing materials, and develop a 
+sequel outline. Also research similar stories in the genre and create a 
+comparative analysis.
+
+================================================================================
+                   5. RESEARCH + ANALYSIS TEST
+================================================================================
+
+Research the latest developments in quantum computing, machine learning, and 
+biotechnology. Create a comprehensive analysis comparing these three fields, 
+their current state, future potential, and convergence opportunities. Then 
+design a new technology concept that combines all three fields, create a 
+business plan for commercialization, develop a technical specification document, 
+and create visual mockups. Also analyze the competitive landscape and create a 
+risk assessment report.
+
+================================================================================
+                    6. MEMORY + CONTEXT TEST
+================================================================================
+
+Remember that I'm working on a project about sustainable urban development. 
+Now research the latest smart city technologies, analyze their environmental 
+impact, compare different implementation strategies, create a detailed project 
+plan, generate cost estimates, design a timeline, create visual presentations, 
+and set up a reminder system for project milestones. Also create a knowledge 
+base of all the information gathered and generate a summary report for stakeholders.
+
+================================================================================
+                  7. EXTREME CONTEXT SWITCHING TEST
+================================================================================
+
+First, help me debug a Python script that's having issues with async functions 
+and database connections. Then switch to creating a business plan for a tech 
+startup. After that, analyze the current stock market trends. Then write a 
+poem about artificial intelligence. Finally, create a comprehensive research 
+report about renewable energy technologies. Throughout this process, maintain 
+context from all previous tasks and create connections between them.
+
+================================================================================
+                    8. LONG CONVERSATION TEST
+================================================================================
+
+Let's have a detailed conversation about machine learning. Ask me questions 
+about my experience, provide detailed explanations, create examples, analyze 
+different algorithms, discuss real-world applications, explore ethical 
+considerations, and help me understand complex concepts. Keep track of 
+everything we discuss and build upon previous points. After 10-15 exchanges, 
+ask me to summarize what we've learned and create a comprehensive study guide.
+
+================================================================================
+                      9. ERROR RECOVERY TEST
+================================================================================
+
+Create a complex multi-step task that involves file operations, web searches, 
+data analysis, and creative content generation. Make it intentionally complex 
+enough that it might hit context limits or encounter errors. Then observe how 
+the system handles errors, recovers, and continues the task. Test the system's 
+ability to maintain context across error recovery.
+
+================================================================================
+                  10. PERFORMANCE MONITORING TEST
+================================================================================
+
+Perform a series of 20 different tasks ranging from simple file operations to 
+complex analysis. Monitor the context management system's performance, token 
+usage, compression ratios, and success rates. Pay attention to how the system 
+adapts its strategy based on task type and context size. Check the analytics 
+to see how well the system is performing.
+
+================================================================================
+                            TESTING PROTOCOL
+================================================================================
+
+RECOMMENDED TEST SEQUENCE:
+
+1. Start with Context Overflow Test (#1) - This tests the core problem
+2. Try Multi-Step Execution Test (#2) - Tests tool execution optimization  
+3. Use Complex Reasoning Test (#3) - Tests rich context handling
+4. Test Creative Task Test (#4) - Tests balanced context strategy
+5. Run Research + Analysis Test (#5) - Tests enhanced context management
+6. Finally, try Memory + Context Test (#6) - Tests full integration
+
+EXPECTED OUTCOMES:
+
+- MALFORMED_FUNCTION_CALL errors should be significantly reduced or eliminated
+- Context size should be automatically optimized based on task type
+- System should gracefully handle context overflow situations
+- Performance should remain consistent across different task types
+- Analytics should provide insights into system optimization
+
+MONITORING METRICS:
+
+- Token usage per interaction
+- Context compression ratios
+- Task detection accuracy
+- Error rates and recovery success
+- Response times and performance trends
+- Context relevance scores
+
+================================================================================
+                            USAGE INSTRUCTIONS
+================================================================================
+
+1. Copy and paste each query into AgentBlack
+2. Observe the system's response and behavior
+3. Check for any MALFORMED_FUNCTION_CALL errors
+4. Monitor context size and optimization
+5. Test the system's ability to maintain context across interactions
+6. Verify that the intelligent context management is working as expected
+
+The new intelligent context management system should handle these stress tests 
+much better than the previous system, demonstrating the effectiveness of the 
+production-grade context optimization features.
+
+================================================================================ 

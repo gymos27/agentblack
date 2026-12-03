@@ -1,0 +1,95 @@
+# ===========================
+# Python
+# ===========================
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ===========================
+# Environment & Secrets
+# ===========================
+.env
+.env.*
+!.env.example
+agentblackkey.txt
+firebase_service_account.json
+
+# ===========================
+# Logs
+# ===========================
+*.log
+*.log.*
+scratch/
+ui/lint_output*.txt
+
+
+# ===========================
+# Data & Runtime Files
+# ===========================
+
+# SQLite databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+runs/
+
+# Memory / context (user-specific runtime data)
+memory/context.json
+memory/conversation_history.json
+memory/conversation_summaries.json
+memory/knowledge_base.json
+memory/user_preferences.json
+memory/user_profile.json
+memory/vectors/
+memory/summaries/
+memory/external_memory/
+memory/context_analytics/
+
+# Data directory runtime files
+data/agent_knowledge.json
+data/api_keys_status.json
+data/notifications.db
+data/scratchpad.md
+data/todo.json
+data/tasks/tasks.json
+data/code/
+data/context_analytics/
+data/sounds/
+
+# Research output (generated at runtime)
+AI_Research/
+
+# ===========================
+# IDE & Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===========================
+# OS Files
+# ===========================
+desktop.ini
+ehthumbs.db
